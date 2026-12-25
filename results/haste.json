@@ -1,0 +1,159 @@
+{
+ "high": 0.1,
+ "flagged": 0.1,
+ "customers": 5615,
+ "risky": 115,
+ "found": {
+  "unusual_alone": {
+   "share": 0.4783,
+   "range": [
+    0.393,
+    0.5652
+   ]
+  },
+  "signs_alone": {
+   "share": 0.367,
+   "range": [
+    0.2939,
+    0.4452
+   ]
+  },
+  "unusual": {
+   "share": 0.3757,
+   "range": [
+    0.3008,
+    0.4591
+   ]
+  },
+  "signs": {
+   "share": 0.2522,
+   "range": [
+    0.1774,
+    0.3374
+   ]
+  },
+  "both": {
+   "share": 0.2348,
+   "range": [
+    0.1617,
+    0.3062
+   ]
+  },
+  "informed": {
+   "share": 0.8957,
+   "range": [
+    0.8434,
+    0.9461
+   ]
+  },
+  "signup": {
+   "share": 0.2157,
+   "range": [
+    0.1495,
+    0.2852
+   ]
+  }
+ },
+ "gaps": {
+  "both_vs_unusual_alone": {
+   "gap": -0.2435,
+   "range": [
+    -0.327,
+    -0.16
+   ]
+  },
+  "both_vs_signs_alone": {
+   "gap": -0.1322,
+   "range": [
+    -0.1896,
+    -0.0765
+   ]
+  },
+  "both_vs_unusual": {
+   "gap": -0.1409,
+   "range": [
+    -0.2278,
+    -0.0557
+   ]
+  },
+  "both_vs_signs": {
+   "gap": -0.0174,
+   "range": [
+    -0.0574,
+    0.0191
+   ]
+  },
+  "both_vs_informed": {
+   "gap": -0.6609,
+   "range": [
+    -0.7478,
+    -0.5826
+   ]
+  },
+  "both_vs_signup": {
+   "gap": 0.0191,
+   "range": [
+    -0.0765,
+    0.113
+   ]
+  }
+ },
+ "review": {
+  "unusual-0.02": {
+   "share": 0.4049,
+   "range": [
+    0.3387,
+    0.4678
+   ]
+  },
+  "unusual-0.05": {
+   "share": 0.6713,
+   "range": [
+    0.5965,
+    0.7496
+   ]
+  },
+  "unusual-0.1": {
+   "share": 0.8017,
+   "range": [
+    0.7357,
+    0.8643
+   ]
+  },
+  "unusual-0.2": {
+   "share": 0.8504,
+   "range": [
+    0.793,
+    0.9096
+   ]
+  },
+  "random-0.02": {
+   "share": 0.2517,
+   "range": [
+    0.2235,
+    0.2805
+   ]
+  },
+  "random-0.05": {
+   "share": 0.5056,
+   "range": [
+    0.4589,
+    0.5485
+   ]
+  },
+  "random-0.1": {
+   "share": 0.5809,
+   "range": [
+    0.5292,
+    0.6362
+   ]
+  },
+  "random-0.2": {
+   "share": 0.7148,
+   "range": [
+    0.6626,
+    0.767
+   ]
+  }
+ }
+}

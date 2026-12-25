@@ -1,0 +1,362 @@
+[
+ {
+  "type": "individual",
+  "occupation": "part_time",
+  "industry": null,
+  "declared": 2486,
+  "years": -0.2,
+  "signup": "low",
+  "unusual": "medium",
+  "reviewed": "low",
+  "risky": false,
+  "role": "lookalike_rent_collector",
+  "why": {
+   "up": [
+    "late_share",
+    "senders"
+   ],
+   "down": [
+    "card_share",
+    "cash_out"
+   ]
+  },
+  "money_in": 6844.06,
+  "in_vs_declared": 0.69,
+  "quick_out": 0.28,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 7.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "individual",
+  "occupation": "student",
+  "industry": null,
+  "declared": 1767,
+  "years": 0.1,
+  "signup": "low",
+  "unusual": "medium",
+  "reviewed": "high",
+  "risky": true,
+  "role": "mule",
+  "why": {
+   "up": [
+    "card_share",
+    "cash_out"
+   ],
+   "down": [
+    "late_share",
+    "count_in"
+   ]
+  },
+  "money_in": 4179.6,
+  "in_vs_declared": 0.59,
+  "quick_out": 0.92,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 6.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "business",
+  "occupation": null,
+  "industry": "448140.0",
+  "declared": 14152,
+  "years": 1.2,
+  "signup": "medium",
+  "unusual": "low",
+  "reviewed": "medium",
+  "risky": false,
+  "role": "lookalike_importer",
+  "why": {
+   "up": [
+    "cash_out",
+    "receivers"
+   ],
+   "down": [
+    "largest_in",
+    "late_share"
+   ]
+  },
+  "money_in": 41218.08,
+  "in_vs_declared": 0.73,
+  "quick_out": 0.32,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 16380.05,
+  "senders": 40.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "business",
+  "occupation": null,
+  "industry": "541611.0",
+  "declared": 8238,
+  "years": 1.0,
+  "signup": "medium",
+  "unusual": "high",
+  "reviewed": "medium",
+  "risky": true,
+  "role": "collector",
+  "why": {
+   "up": [
+    "quick_out",
+    "count_in"
+   ],
+   "down": [
+    "in_vs_declared",
+    "largest_in"
+   ]
+  },
+  "money_in": 17784.28,
+  "in_vs_declared": 0.54,
+  "quick_out": 0.11,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 23.0,
+  "crypto_out": 6607.46
+ },
+ {
+  "type": "individual",
+  "occupation": "hospitality",
+  "industry": null,
+  "declared": 5050,
+  "years": 3.2,
+  "signup": "low",
+  "unusual": "low",
+  "reviewed": "medium",
+  "risky": false,
+  "role": null,
+  "why": {
+   "up": [
+    "cash_out",
+    "senders"
+   ],
+   "down": [
+    "card_share",
+    "count_out"
+   ]
+  },
+  "money_in": 20680.05,
+  "in_vs_declared": 1.02,
+  "quick_out": 0.23,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 5.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "individual",
+  "occupation": "part_time",
+  "industry": null,
+  "declared": 2676,
+  "years": 0.9,
+  "signup": "low",
+  "unusual": "medium",
+  "reviewed": "high",
+  "risky": true,
+  "role": "mule",
+  "why": {
+   "up": [
+    "cash_out",
+    "late_share"
+   ],
+   "down": [
+    "card_share",
+    "in_vs_declared"
+   ]
+  },
+  "money_in": 715.46,
+  "in_vs_declared": 0.07,
+  "quick_out": 0.76,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 4.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "individual",
+  "occupation": "education",
+  "industry": null,
+  "declared": 9546,
+  "years": 9.7,
+  "signup": "low",
+  "unusual": "low",
+  "reviewed": "low",
+  "risky": false,
+  "role": null,
+  "why": {
+   "up": [
+    "receivers",
+    "quick_out"
+   ],
+   "down": [
+    "card_share",
+    "largest_in"
+   ]
+  },
+  "money_in": 38534.18,
+  "in_vs_declared": 1.01,
+  "quick_out": 0.23,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 2.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "individual",
+  "occupation": "construction",
+  "industry": null,
+  "declared": 2992,
+  "years": 6.6,
+  "signup": "low",
+  "unusual": "high",
+  "reviewed": "medium",
+  "risky": false,
+  "role": "lookalike_reseller",
+  "why": {
+   "up": [
+    "count_in",
+    "quick_out"
+   ],
+   "down": [
+    "card_share",
+    "largest_in"
+   ]
+  },
+  "money_in": 19005.82,
+  "in_vs_declared": 1.59,
+  "quick_out": 0.64,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 61.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "individual",
+  "occupation": "gig_driver",
+  "industry": null,
+  "declared": 1069,
+  "years": 1.4,
+  "signup": "low",
+  "unusual": "low",
+  "reviewed": "medium",
+  "risky": true,
+  "role": "mule",
+  "why": {
+   "up": [
+    "senders",
+    "money_in"
+   ],
+   "down": [
+    "cash_out",
+    "late_share"
+   ]
+  },
+  "money_in": 4616.81,
+  "in_vs_declared": 1.08,
+  "quick_out": 0.83,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 10.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "business",
+  "occupation": null,
+  "industry": "423990.0",
+  "declared": 31975,
+  "years": 2.8,
+  "signup": "high",
+  "unusual": "high",
+  "reviewed": "medium",
+  "risky": true,
+  "role": "trading_company",
+  "why": {
+   "up": [
+    "count_in",
+    "in_vs_declared"
+   ],
+   "down": [
+    "senders",
+    "largest_in"
+   ]
+  },
+  "money_in": 313698.03,
+  "in_vs_declared": 2.45,
+  "quick_out": 0.39,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 409486.04,
+  "senders": 39.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "individual",
+  "occupation": "retail",
+  "industry": null,
+  "declared": 1317,
+  "years": 0.1,
+  "signup": "low",
+  "unusual": "medium",
+  "reviewed": "high",
+  "risky": true,
+  "role": "mule",
+  "why": {
+   "up": [
+    "count_out",
+    "late_share"
+   ],
+   "down": [
+    "cash_out",
+    "in_vs_declared"
+   ]
+  },
+  "money_in": 1964.57,
+  "in_vs_declared": 0.37,
+  "quick_out": 0.96,
+  "cash_in": 0.0,
+  "cash_in_count": 0.0,
+  "abroad": 0.0,
+  "senders": 5.0,
+  "crypto_out": 0.0
+ },
+ {
+  "type": "individual",
+  "occupation": "hospitality",
+  "industry": null,
+  "declared": 3563,
+  "years": 10.4,
+  "signup": "low",
+  "unusual": "low",
+  "reviewed": "low",
+  "risky": false,
+  "role": null,
+  "why": {
+   "up": [
+    "quick_out",
+    "receivers"
+   ],
+   "down": [
+    "card_share",
+    "largest_in"
+   ]
+  },
+  "money_in": 14989.79,
+  "in_vs_declared": 1.05,
+  "quick_out": 0.38,
+  "cash_in": 576.0,
+  "cash_in_count": 2.0,
+  "abroad": 0.0,
+  "senders": 2.0,
+  "crypto_out": 0.0
+ }
+]
