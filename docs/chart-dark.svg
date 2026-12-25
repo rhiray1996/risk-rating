@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="640" height="262" role="img" aria-label="A small human review finds most of the risky customers. Rating given at sign-up: 21.6%, Unusual behavior, no labels: 47.8%, After reviewing 5%: 67.1%, After reviewing 10%: 80.2%, If every true answer were known: 89.6%" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="0" y="22" font-size="19" font-weight="600" fill="#efefef">A small human review finds most of the risky customers</text>
+<text x="0" y="46" font-size="15" fill="#9aa4af">Share of the 115 risky customers who were rated high (Haste data)</text>
+<text x="256" y="86" text-anchor="end" font-size="16" fill="#efefef">Rating given at sign-up</text>
+<path d="M268 68H330.9a4 4 0 0 1 4 4V88a4 4 0 0 1 -4 4H268z" fill="#59636e"/>
+<text x="342.9" y="86" font-size="16" fill="#efefef">21.6%</text>
+<text x="256" y="124" text-anchor="end" font-size="16" fill="#efefef">Unusual behavior, no labels</text>
+<path d="M268 106H412.3a4 4 0 0 1 4 4V126a4 4 0 0 1 -4 4H268z" fill="#59636e"/>
+<text x="424.3" y="124" font-size="16" fill="#efefef">47.8%</text>
+<text x="256" y="162" text-anchor="end" font-size="16" font-weight="600" fill="#efefef">After reviewing 5%</text>
+<path d="M268 144H472.1a4 4 0 0 1 4 4V164a4 4 0 0 1 -4 4H268z" fill="#338ced"/>
+<text x="484.1" y="162" font-size="16" font-weight="600" fill="#efefef">67.1%</text>
+<text x="256" y="200" text-anchor="end" font-size="16" font-weight="600" fill="#efefef">After reviewing 10%</text>
+<path d="M268 182H512.5a4 4 0 0 1 4 4V202a4 4 0 0 1 -4 4H268z" fill="#338ced"/>
+<text x="524.5" y="200" font-size="16" font-weight="600" fill="#efefef">80.2%</text>
+<text x="256" y="238" text-anchor="end" font-size="16" fill="#efefef">If every true answer were known</text>
+<path d="M268 220H541.7a4 4 0 0 1 4 4V240a4 4 0 0 1 -4 4H268z" fill="#59636e"/>
+<text x="553.7" y="238" font-size="16" fill="#efefef">89.6%</text>
+<path d="M268 62V252" stroke="#30363d"/>
+</svg>
